@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Mohammed · محمد — Discord bots & networking" width="100%"/>
+<img src="assets/banner.svg" alt="Mohammed · محمد — a pixel flower wired into a network" width="100%"/>
 
 <a href="https://github.com/mhmd-ccna">
-  <img src="https://readme-typing-svg.demolab.com?font=Cairo&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Mohammed+%F0%9F%91%8B;Discord+bots+in+Python+%F0%9F%A4%96;Networking+%26+CCNA+%F0%9F%8C%90;Always+learning%2C+always+building" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Cairo&weight=600&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Mohammed+%F0%9F%91%8B;Discord+bots+in+Python+%F0%9F%A4%96;Networking+%26+CCNA+%F0%9F%8C%90;Always+learning%2C+always+building" alt="Typing intro"/>
 </a>
 
 <p>
-  <a href="https://github.com/mhmd-ccna?tab=repositories"><img src="https://img.shields.io/badge/Projects-062a43?style=for-the-badge&logo=github&logoColor=67e8f9" alt="Projects"/></a>
-  <img src="https://img.shields.io/badge/Discord%20bots-062a43?style=for-the-badge&logo=discord&logoColor=67e8f9" alt="Discord bots"/>
-  <img src="https://img.shields.io/badge/CCNA-062a43?style=for-the-badge&logo=cisco&logoColor=67e8f9" alt="CCNA"/>
-  <img src="https://komarev.com/ghpvc/?username=mhmd-ccna&color=0891b2&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
+  <a href="https://github.com/mhmd-ccna?tab=repositories"><img src="https://img.shields.io/badge/Projects-1b1038?style=for-the-badge&logo=github&logoColor=c4b5fd" alt="Projects"/></a>
+  <img src="https://img.shields.io/badge/Discord%20bots-1b1038?style=for-the-badge&logo=discord&logoColor=c4b5fd" alt="Discord bots"/>
+  <img src="https://img.shields.io/badge/CCNA-1b1038?style=for-the-badge&logo=cisco&logoColor=c4b5fd" alt="CCNA"/>
+  <img src="https://komarev.com/ghpvc/?username=mhmd-ccna&color=7c3aed&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
 </div>
@@ -78,5 +78,5 @@ mohammed = {
 ---
 
 <p align="center">
-  <sub>Made with 💙 by Mohammed · صُنع بحب</sub>
+  <sub>Made with 💜 by Mohammed · صُنع بحب</sub>
 </p>
